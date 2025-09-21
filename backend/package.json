@@ -1,0 +1,19 @@
+{
+  "name": "yt-mini-dashboard-backend",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.4.0",
+    "cookie-session": "^2.0.0",
+    "prisma": "^5.0.0",
+    "@prisma/client": "^5.0.0",
+    "googleapis": "^121.0.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  }
+}
